@@ -59,16 +59,14 @@ The output images are contour-based masks where the heart region is segmented af
 
 | Heart | Input | Output |
 | --- | --- | --- |
-| 1 | ![heart 1 input](input/heart_1.png) | ![heart 1 output](output/heart_1.png) |
-| 2 | ![heart 2 input](input/heart_2.png) | ![heart 2 output](output/heart_2.png) |
-| 3 | ![heart 3 input](input/heart_3.png) | ![heart 3 output](output/heart_3.png) |
-| 4 (v1) | ![heart 4 input](input/heart_4.png) | ![heart 4 v1 output](output/heart_4_v1.png) |
-| 4 (v2) | ![heart 4 input](input/heart_4.png) | ![heart 4 v2 output](output/heart_4_v2.png) |
-| 5 | ![heart 5 input](input/heart_5.png) | ![heart 5 output](output/heart_5.png) |
-| 6 | ![heart 6 input](input/heart_6.png) | ![heart 6 output](output/heart_6.png) |
-| 7 | ![heart 7 input](input/heart_7.png) | ![heart 7 output](output/heart_7.png) |
-| 8 | ![heart 8 input](input/heart_8.png) | ![heart 8 output](output/heart_8.png) |
-| 9 | ![heart 9 input](input/heart_9.png) | ![heart 9 output](output/heart_9.png) |
-| 10 | ![heart 10 input](input/heart_10.png) | ![heart 10 output](output/heart_10.png) |
-
-
+| 1 | ![heart 1 input](hearts/input/heart_1.png) | ![heart 1 output](hearts/output/heart_1.png) |
+| 2 | ![heart 2 input](hearts/input/heart_2.png) | ![heart 2 output](hearts/output/heart_2.png) |
+| 3 | ![heart 3 input](hearts/input/heart_3.png) | ![heart 3 output](hearts/output/heart_3.png) |
+| 4a | ![heart 4 input](hearts/input/heart_4.png) | ![heart 4 v1 output](hearts/output/heart_4_v1.png) |
+| 4b | ![heart 4 input](hearts/input/heart_4.png) | ![heart 4 v2 output](hearts/output/heart_4_v2.png) |
+| 5 | ![heart 5 input](hearts/input/heart_5.png) | ![heart 5 output](hearts/output/heart_5.png) |
+| 6 | ![heart 6 input](hearts/input/heart_6.png) | ![heart 6 output](hearts/output/heart_6.png) |
+| 7 | ![heart 7 input](hearts/input/heart_7.png) | ![heart 7 output](hearts/output/heart_7.png) |
+| 8 | ![heart 8 input](hearts/input/heart_8.png) | ![heart 8 output](hearts/output/heart_8.png) |
+| 9 | ![heart 9 input](hearts/input/heart_9.png) | ![heart 9 output](hearts/output/heart_9.png) |
+| 10 | ![heart 10 input](hearts/input/heart_10.png) | ![heart 10 output](hearts/output/heart_10.png) |
