@@ -1,0 +1,11 @@
+image = cv2.imread("../input/hearts 4.png")
+
+hsv_img = cv2.cvtColor(image, cv2.COLOR_BGR2HSV)
+
+light_green = (40, 40, 40)
+dark_green = (70, 255, 255)
+mask = cv2.inRange(hsv_img, light_green, dark_green)
+
+mask = 255 - mask
+
+cv2.imwrite('/kaggle/working/hearts out V2 4.png',mask)
